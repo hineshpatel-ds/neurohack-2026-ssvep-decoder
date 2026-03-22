@@ -1,0 +1,1 @@
+# neurohack-2026-ssvep-decoder
