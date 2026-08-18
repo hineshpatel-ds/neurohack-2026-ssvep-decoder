@@ -9,9 +9,9 @@
 
 | Name | Role |
 |------|------|
-| [Person 1 Name] | EEG Introduction & Dataset Analysis |
+| Prabhat Sundarpalli | EEG Introduction & Dataset Analysis |
 | Hinesh Patel | Data Cleaning, Preprocessing & Modeling |
-| [Person 3 Name] | Personalized Calibration & Clinical Application |
+| Kishan Rathod | Personalized Calibration & Clinical Application |
 
 ---
 
@@ -82,38 +82,34 @@ Training on 70% of one specific person's data and testing on their remaining 30%
 ## 📈 Key Visualizations
 
 ### Proof of Life — Brain Resonance at 10.43 Hz
-![PSD Before After]
+![PSD Before After](plots/psd.png)
 > Before cleaning: noisy, no clear pattern. After cleaning: sharp spike at exactly the attended frequency.
 
 ### Signal Quality per Frequency
-![SNR Chart]
+![SNR Chart](plots/snr.png)
 > All 6 frequencies show positive SNR. 10.00 Hz is weakest (3.67 dB) due to overlap with natural Alpha rhythm (8–12 Hz).
 
 ### Classification Confusion Matrix
-![Confusion Matrix]
+![Confusion Matrix](plots/confusion_matrix.png)
 > Strong diagonal = correct predictions. Middle frequencies (10.91 Hz) hardest to classify — sandwiched between neighbours.
 
 ### Performance vs. Clinical Standards
-![Accuracy Chart]
+![Accuracy Chart](plots/accuracy_comparison.png)
 > From 16.7% luck to 94.5% personalized precision — crossing the clinical deployment threshold.
 
 ---
 
 ## 🚀 Quick Start
 
-### Run in Google Colab
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_COLAB_LINK_HERE)
-
 ### Run Locally
 
 ```bash
 # 1. Clone this repo
-git clone https://github.com/YOUR_USERNAME/neurohack-2026-ssvep-decoder
+git clone https://github.com/hineshpatel-ds/neurohack-2026-ssvep-decoder
 cd neurohack-2026-ssvep-decoder
 
 # 2. Install dependencies
-pip install mne numpy scipy matplotlib scikit-learn jupyter
+pip install -r requirements.txt
 
 # 3. Download the dataset
 # Data: https://ncilnas.psychology.dal.ca:5001/sharing/CQCcpAIhC
@@ -126,14 +122,7 @@ jupyter notebook notebook/NeuroHack.ipynb
 
 ### Dependencies
 
-```
-mne >= 1.0
-numpy
-scipy
-matplotlib
-scikit-learn
-jupyter
-```
+See [requirements.txt](requirements.txt) — mne, numpy, scipy, pandas, scikit-learn, matplotlib, seaborn, jupyter.
 
 ---
 
@@ -143,18 +132,20 @@ jupyter
 neurohack-2026-ssvep-decoder/
 │
 ├── README.md
+├── LICENSE
+├── requirements.txt
 │
 ├── notebook/
 │   └── NeuroHack.ipynb          # Full pipeline: cleaning → modeling → results
 │
 ├── plots/
-│   ├── psd_proof_of_life.png    # Before/After cleaning comparison
-│   ├── snr_per_frequency.png    # Signal quality per frequency
+│   ├── psd.png                  # Before/After cleaning comparison
+│   ├── snr.png                  # Signal quality per frequency
 │   ├── confusion_matrix.png     # Classification results
-│   └── accuracy_4bar.png        # Model comparison chart
+│   └── accuracy_comparison.png  # Model comparison chart
 │
 └── presentation/
-    └── neurohack_presentation.pptx
+    └── Team NeuroFlicks.pptx
 ```
 
 ---
@@ -185,6 +176,12 @@ neurohack-2026-ssvep-decoder/
 - BrainFlow: https://brainflow.org
 - Neural Data Science textbook: https://neuraldatascience.io
 - SURGE NeuroTech Club: https://github.com/SURGE-NeuroTech-Club
+
+---
+
+## 📄 License
+
+MIT — see [LICENSE](LICENSE).
 
 ---
 
